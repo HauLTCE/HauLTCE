@@ -1,10 +1,6 @@
-# Hi, I'm Hau
+Hey — I'm a developer and homelab guy who writes tools in my free time. Feel free to check them out.
 
-Software developer focused on backend systems and C#, with a side interest in game development.
-
-Most of my technical work centers on server-side architecture, APIs, and automation tooling. Outside of code, I write multi-episode fiction and build detailed worlds, covering everything from political histories and magic systems to interactive atlases.
-
-### What I Work On
-- **Backend & Systems:** C#, .NET, network services, and automation tools
-- **Game Dev:** Mechanics prototyping and small-scale 2D/3D projects
-- **Writing & Worldbuilding:** Episodic fiction, canonical lore vaults, and world design
+- **Currently working on:** **Pane** — a minimalistic browser with a low memory and storage footprint for Windows and Linux.
+- **Status:** Looking for a job.
+- **Hardware:** Computer hardware nerd, especially into the cursed ones.
+- **YouTube:** I run a channel where I mainly stream games.
